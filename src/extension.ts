@@ -2,8 +2,8 @@
  * Author: Nikolay Dvurechensky
  * Site: https://dvurechensky.pro/
  * Gmail: dvurechenskysoft@gmail.com
- * Last Updated: 16 декабря 2026 06:52:58
- * Version: 1.0.479
+ * Last Updated: 17 декабря 2026 06:52:53
+ * Version: 1.0.480
  */
 
 import * as vscode from 'vscode';
